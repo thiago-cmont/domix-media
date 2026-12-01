@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Domix Grupo – Apresentação de serviços</title>
+<meta name="description" content="Domix Grupo: controle integrado de pragas e de pássaros, limpeza em altura com drone e alpinistas, e Saúde e Segurança do Trabalho. Quase 20 anos atendendo todo o Nordeste.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Domix Grupo">
+<meta property="og:title" content="Domix Grupo – Apresentação de serviços">
+<meta property="og:description" content="Três pilares de serviço. Uma solução integrada. Pragas e pássaros, limpeza em altura com drone e alpinistas, e Segurança do Trabalho.">
+<meta property="og:url" content="https://domix.media/">
+<meta property="og:image" content="https://domix.media/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#072B41">
+<link rel="icon" href="img/icone.png">
+<link rel="apple-touch-icon" href="img/icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap">
+<style>
+/* VOICE: técnica, direta, confiante — material comercial B2B de uma empresa de engenharia
+   IDEA: o portfólio impresso da Domix virando um "story" que se desliza com o dedo
+   PICTURE: cada serviço abre com a foto ou o vídeo real da operação (drone, rover, alpinistas)
+   COLOUR and TYPE: azul-marinho Domix #072B41, dourado #BBAD88, creme #F7F4EE; Outfit fina com palavra-chave em negrito
+   LAYOUT: uma página por tela, mídia no alto, texto embaixo, navegação fixa no rodapé */
+:root{--navy:#072B41;--navy2:#0D3A55;--gold:#BBAD88;--gold2:#8A7C55;--cream:#F7F4EE;--ink:#072B41;--muted:#4A5F6E;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;background:var(--navy);overflow:hidden}
+body{font:17px/1.5 Outfit,system-ui,sans-serif;color:var(--ink)}
+a{color:inherit}
+.deck{display:flex;height:100dvh;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow-y:auto;background:var(--cream);position:relative;padding-bottom:96px}
+.s.dark{background:linear-gradient(160deg,var(--navy2),var(--navy) 55%,#04202F);color:#fff}
+.in{max-width:620px;margin:0 auto;padding:24px clamp(20px,5vw,40px) 8px}
+.media{position:relative;width:100%;max-width:620px;margin:0 auto;aspect-ratio:4/3;overflow:hidden;background:#0b2233}
+.media.tall{aspect-ratio:4/4.4}
+.media video,.media img:not(.logo){width:100%;height:100%;object-fit:cover;display:block}
+.logo{position:absolute;left:20px;top:calc(16px + env(safe-area-inset-top));height:54px;width:auto;z-index:2;filter:drop-shadow(0 1px 6px rgba(0,0,0,.35))}
+.k{font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);margin:4px 0 8px}
+.dark .k{color:var(--gold)}
+h1,h2{font-weight:300;line-height:1.08;margin:0 0 12px;text-wrap:balance}
+h1{font-size:clamp(34px,8.5vw,48px)}
+h2{font-size:clamp(28px,7vw,38px)}
+h1 b,h2 b{font-weight:600}
+p{margin:0 0 14px;color:var(--muted)}
+.dark p{color:#D6DEE5}
+ul{list-style:none;margin:6px 0 16px;padding:0;display:grid;gap:10px}
+li{display:grid;grid-template-columns:12px 1fr;gap:12px;align-items:baseline}
+li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--gold);transform:translateY(-1px)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 18px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--gold);background:#fff;color:var(--navy);font-weight:600;font-size:16px;text-decoration:none}
+.btn.solid{background:var(--navy);color:#fff;border-color:var(--navy)}
+.dark .btn{background:transparent;color:#fff}
+.btn.wa{background:#1FA855;border-color:#1FA855;color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+.cards{display:grid;gap:12px;margin:12px 0 8px}
+.card{display:block;text-decoration:none;background:#fff;border:1px solid #DDD5C2;border-radius:18px;padding:16px 18px}
+.dark .card{background:rgba(255,255,255,.06);border-color:rgba(187,173,136,.55)}
+.card b{display:block;font-size:20px;font-weight:600;line-height:1.2;margin-top:2px}
+.card span{font-size:15px;color:var(--muted)}
+.dark .card span{color:#C9D3DC}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 14px}
+.grid2 .card{padding:14px}
+.grid2 .card b{font-size:18px}
+.grid2 .card span{font-size:14px;line-height:1.35;display:block;margin-top:4px}
+.tech{background:linear-gradient(160deg,var(--navy2),var(--navy));color:#fff;border-radius:20px;padding:18px 20px;display:grid;grid-template-columns:1fr 110px;gap:14px;align-items:center}
+.tech img{width:110px;height:130px;object-fit:cover;object-position:top;border-radius:14px}
+.tech .k{color:var(--gold);margin:0 0 4px}
+.tech b{font-size:19px;font-weight:600;display:block}
+.tech small{display:block;color:#D6DEE5;font-size:14px;line-height:1.4;margin-top:4px}
+.box{background:#fff;border:1.5px solid var(--gold);border-radius:18px;padding:16px 18px;margin:6px 0 16px}
+.box b{font-size:21px;letter-spacing:.02em}
+.sstsvg{display:block;max-width:330px;margin:10px auto 0}
+.device{display:block;margin:0 auto;max-height:150px;width:auto;background:#fff;border-radius:16px;padding:10px}
+.cover{height:100dvh;padding-bottom:0;display:grid;grid-template-rows:1fr auto}
+.cover .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,32,47,.55) 0%,rgba(4,32,47,.1) 30%,rgba(7,43,65,.85) 62%,#072B41 80%)}
+.cover .in{position:relative;align-self:end;padding-bottom:120px;color:#fff}
+.cover p{color:#D6DEE5}
+.hint{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--gold)}
+.contact{font-size:15px;color:var(--muted);margin-top:10px;line-height:1.6;overflow-wrap:anywhere}
+.dark .contact{color:#C9D3DC}
+.big{font-size:clamp(26px,6.6vw,34px);font-weight:700;color:#fff;display:block;margin:4px 0 2px;white-space:nowrap}
+.map{display:grid;grid-template-columns:1fr 130px;gap:16px;align-items:center;margin-top:8px}
+.map img{width:130px;height:auto}
+.credit{font-size:11px;color:#8FA3B3}
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(7,43,65,0),rgba(7,43,65,.92) 40%)}
+.nav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gold);background:rgba(7,43,65,.85);color:#fff;font:inherit;font-size:22px;cursor:pointer}
+.nav button:disabled{opacity:.35;cursor:default}
+.nav button:focus-visible,.btn:focus-visible,.card:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.dots{display:flex;gap:7px;flex-wrap:wrap;justify-content:center}
+.dots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:rgba(255,255,255,.35)}
+.dots button[aria-current=true]{background:var(--gold);width:22px;border-radius:5px}
+@media (min-width:900px){.media{border-radius:0 0 22px 22px}}
+@media (prefers-reduced-motion:reduce){.deck{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main class="deck" id="deck" aria-label="Apresentação Domix Grupo">
+
+<section class="s dark cover" aria-label="Capa">
+<img class="bg" src="img/drones-vidro.jpg" alt="Dois drones da Domix lavando uma fachada de vidro">
+<div class="shade"></div>
+<img class="logo" src="img/logo-branca.png" alt="Domix Grupo">
+<div class="in">
+<div class="k">Portfólio de serviços</div>
+<h1>Três pilares de serviço.<br><b>Uma solução integrada.</b></h1>
+<p>Quase 20 anos no mercado, atendendo grandes grupos em todo o Nordeste, com responsabilidade técnica de engenharia.</p>
+<span class="hint">Deslize para conhecer <span aria-hidden="true">→</span></span>
+</div>
+</section>
+
+<section class="s" aria-label="Três pilares">
+<div class="in" style="padding-top:calc(28px + env(safe-area-inset-top))">
+<img src="img/logo-azul.png" alt="Domix Grupo" style="height:52px;width:auto;margin-bottom:14px">
+<div class="k">Como trabalhamos</div>
+<h2>Três pilares. <b>Uma solução integrada.</b></h2>
+<p>A limpeza em altura remove fezes e ninhos. O controle de pássaros impede o retorno das aves e o controle de pragas elimina os vetores associados. A segurança do trabalho garante que tudo seja executado conforme as NRs.</p>
+<div class="cards">
+<a class="card" href="#pragas"><span>Pilar 01</span><b>Controle Integrado de Pragas Urbanas e Agrícolas</b><span>Pragas, pássaros e controle de vegetação com robô</span></a>
+<a class="card" href="#limpeza"><span>Pilar 02</span><b>Limpeza Especializada em Altura</b><span>Alpinistas industriais e drone de limpeza</span></a>
+<a class="card" href="#sst"><span>Pilar 03</span><b>Saúde e Segurança do Trabalho</b><span>Programas, laudos, treinamentos e o sistema DOMIX SST</span></a>
+</div>
+</div>
+</section>
+
+<section class="s dark" id="pragas" aria-label="Controle de pragas">
+<div class="in" style="padding-top:calc(28px + env(safe-area-inset-top))">
+<img src="img/logo-branca.png" alt="Domix Grupo" style="height:52px;width:auto;margin-bottom:18px">
+<div class="k">Pilar 01 · Controle integrado de pragas</div>
+<h2>Sua empresa está <b>protegida</b> contra pragas?</h2>
+<p>Atendimento 24 horas em todo o Nordeste, em áreas urbanas e agrícolas, de pequenas empresas a grandes indústrias.</p>
+<ul>
+<li>Responsável técnico Engenheiro Agrônomo, especialista em Proteção de Plantas (UFV) e Pós-Doutor em Biotecnologia</li>
+<li>Grãos armazenados: monitoramento Storgard, sonda pneumática para amostragem quantitativa e fumigação com fosfina</li>
+<li>Desinsetização, desratização e monitoramento contínuo</li>
+<li>Relatórios técnicos para auditorias e vigilância sanitária</li>
+</ul>
+<div class="btns"><a class="btn" href="https://www.instagram.com/reel/DOgWuLTDPCf/">▶ Veja em ação</a></div>
+</div>
+</section>
+
+<section class="s" aria-label="Controle de pássaros">
+<div class="in" style="padding-top:calc(28px + env(safe-area-inset-top))">
+<img src="img/logo-azul.png" alt="Domix Grupo" style="height:52px;width:auto;margin-bottom:14px">
+<div class="k">Pilar 01 · Controle de pássaros</div>
+<h2>Controlar pombos sem ferir a legislação? <b>A Domix tem!</b></h2>
+<img class="device" src="img/pigeons-out.png" alt="Equipamento Pigeons Out LH-120">
+<ul style="margin-top:16px">
+<li>Não é veneno: barreira repelente que não causa danos às aves, a animais domésticos nem a pessoas</li>
+<li>Sem ruído, com baixo consumo de energia e sem interferir em equipamentos eletrônicos</li>
+<li>Ajuda a prevenir doenças transmitidas por fezes de pombos</li>
+<li>Experiência no setor moageiro, com vistoria e dimensionamento por unidade</li>
+</ul>
+<div class="btns">
+<a class="btn solid" href="https://www.youtube.com/watch?v=UMhCY4zBRsM">▶ Como funciona</a>
+<a class="btn" href="https://www.youtube.com/watch?v=6Ia47xkD9oY">▶ Reportagem Record News</a>
+<a class="btn" href="https://www.youtube.com/watch?v=v9G_CgYhrlk">▶ Indústria alimentícia</a>
+</div>
+</div>
+</section>
+
+<section class="s" aria-label="Robô para controle de vegetação">
+<div class="media tall"><video src="vid/rover.mp4" poster="img/rover-poster.jpg" muted loop playsinline preload="none" aria-label="Robô pulverizando a vegetação entre painéis solares"></video><img class="logo" src="img/logo-branca.png" alt="Domix Grupo"></div>
+<div class="in">
+<div class="k">Pilar 01 · Tecnologia em controle de vegetação</div>
+<h2>Vegetação controlada <b>sem expor o trabalhador</b></h2>
+<p>Robô terrestre de alta precisão, operado a distância: ninguém precisa entrar em áreas de risco. Para subestações e usinas solares.</p>
+<ul>
+<li>Segurança: sem necessidade de acesso de pessoas a áreas de risco</li>
+<li>Alta precisão: aplicação localizada e uniforme, só onde há vegetação</li>
+<li>Controle: supervisão de Engenheiro Agrônomo e de Segurança</li>
+</ul>
+<div class="btns"><a class="btn" href="https://www.instagram.com/reel/Dga6PBTxy9m/">▶ Veja o rover</a></div>
+</div>
+</section>
+
+<section class="s" id="limpeza" aria-label="Limpeza com drone">
+<div class="media"><video src="vid/drone.mp4" poster="img/drone-poster.jpg" muted loop playsinline preload="none" aria-label="Drone da Domix lavando uma fachada"></video><img class="logo" src="img/logo-branca.png" alt="Domix Grupo"></div>
+<div class="in">
+<div class="k">Pilar 02 · Limpeza especializada em altura</div>
+<h2>Acesso difícil para lavar o prédio? <b>O drone chega até 60 m.</b></h2>
+<p>Onde o alpinista não chega, o drone chega. Fachadas, silos, coberturas e placas solares.</p>
+<ul>
+<li>Drone de limpeza: alcance sem andaime e menos exposição de pessoas ao risco</li>
+<li>Planejamento e supervisão por Engenheiro de Segurança do Trabalho</li>
+</ul>
+<div class="btns"><a class="btn" href="https://www.instagram.com/reel/Dd902EbBKnw/">▶ Veja o drone</a></div>
+</div>
+</section>
+
+<section class="s" aria-label="Alpinistas industriais">
+<div class="media tall"><video src="vid/alpinistas.mp4" poster="img/alpinistas-poster.jpg" muted loop playsinline preload="none" aria-label="Alpinistas industriais da Domix limpando um silo"></video><img class="logo" src="img/logo-branca.png" alt="Domix Grupo"></div>
+<div class="in">
+<div class="k">Pilar 02 · Alpinismo industrial</div>
+<h2>Alpinistas industriais <b>com segurança de engenharia</b></h2>
+<ul>
+<li>Trabalho em altura conforme a NR-35</li>
+<li>Fachadas, silos, coberturas e estruturas industriais</li>
+<li>Integração com controle de pássaros e de pragas</li>
+</ul>
+<div class="btns"><a class="btn" href="https://www.instagram.com/reel/DO80pcADF4t/">▶ Veja os alpinistas</a></div>
+</div>
+</section>
+
+<section class="s" id="sst" aria-label="Saúde e Segurança do Trabalho">
+<div class="media"><img src="img/sst.jpg" alt="Equipe com EPI trabalhando em plataforma de silo" style="object-position:center 30%"><img class="logo" src="img/logo-branca.png" alt="Domix Grupo"></div>
+<div class="in">
+<div class="k">Pilar 03 · Saúde e Segurança do Trabalho</div>
+<h2>Sua empresa está <b>preparada</b> para uma fiscalização?</h2>
+<p>Engenheiro de Segurança do Trabalho, Higienista Ocupacional e perito judicial como responsável técnico.</p>
+<ul>
+<li>NR-1: inventário e gestão de riscos, incluindo riscos psicossociais</li>
+<li>Programas, laudos, treinamentos e avaliação de insalubridade e periculosidade</li>
+</ul>
+<div class="box"><b>DOMIX SST</b>
+<p style="margin:6px 0 0">Sistema no computador e app no celular: as informações de SST da empresa reunidas num só lugar, envio dos eventos ao eSocial e tudo atualizado, com gestão contínua e assessoria do nosso time técnico.</p>
+<svg width="100%" height="auto" viewBox="0 0 330 200" role="img" aria-label="Sistema DOMIX SST no computador e no celular, sincronizados e enviando informações ao eSocial" class="sstsvg">
+<rect x="6" y="14" width="196" height="124" rx="9" fill="#072B41"/>
+<rect x="14" y="22" width="180" height="108" rx="3" fill="#F7F4EE"/>
+<rect x="14" y="22" width="180" height="14" rx="3" fill="#0D3A55"/>
+<circle cx="22" cy="29" r="2.5" fill="#BBAD88"/><rect x="30" y="27" width="40" height="4" rx="2" fill="#BBAD88"/>
+<rect x="14" y="36" width="34" height="94" fill="#E8E2D4"/>
+<rect x="20" y="44" width="22" height="4" rx="2" fill="#072B41"/><rect x="20" y="54" width="22" height="4" rx="2" fill="#8A7C55"/><rect x="20" y="64" width="22" height="4" rx="2" fill="#8A7C55"/><rect x="20" y="74" width="22" height="4" rx="2" fill="#8A7C55"/>
+<rect x="56" y="44" width="40" height="24" rx="4" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="61" y="49" width="16" height="4" rx="2" fill="#8A7C55"/><rect x="61" y="57" width="28" height="6" rx="2" fill="#072B41"/>
+<rect x="101" y="44" width="40" height="24" rx="4" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="106" y="49" width="16" height="4" rx="2" fill="#8A7C55"/><rect x="106" y="57" width="28" height="6" rx="2" fill="#072B41"/>
+<rect x="146" y="44" width="40" height="24" rx="4" fill="#FFFFFF" stroke="#DDD5C2"/><rect x="151" y="49" width="16" height="4" rx="2" fill="#8A7C55"/><rect x="151" y="57" width="28" height="6" rx="2" fill="#072B41"/>
+<rect x="56" y="74" width="130" height="50" rx="4" fill="#FFFFFF" stroke="#DDD5C2"/>
+<rect x="66" y="104" width="12" height="14" fill="#BBAD88"/><rect x="84" y="94" width="12" height="24" fill="#0D3A55"/><rect x="102" y="88" width="12" height="30" fill="#BBAD88"/><rect x="120" y="98" width="12" height="20" fill="#0D3A55"/><rect x="138" y="84" width="12" height="34" fill="#BBAD88"/><rect x="156" y="92" width="12" height="26" fill="#0D3A55"/>
+<path d="M0 140h208l-10 12H10z" fill="#0D3A55"/>
+<rect x="164" y="62" width="64" height="122" rx="11" fill="#072B41"/>
+<rect x="169" y="72" width="54" height="104" rx="4" fill="#FFFFFF"/>
+<rect x="187" y="66" width="18" height="3" rx="1.5" fill="#0D3A55"/>
+<rect x="169" y="72" width="54" height="14" rx="4" fill="#0D3A55"/><rect x="174" y="77" width="22" height="4" rx="2" fill="#BBAD88"/>
+<circle cx="177" cy="96" r="4.5" fill="#BBAD88"/><path d="M175 96l1.5 1.5 3-3" stroke="#072B41" stroke-width="1.4" fill="none"/><rect x="185" y="94" width="32" height="4" rx="2" fill="#8A7C55"/>
+<circle cx="177" cy="110" r="4.5" fill="#BBAD88"/><path d="M175 110l1.5 1.5 3-3" stroke="#072B41" stroke-width="1.4" fill="none"/><rect x="185" y="108" width="28" height="4" rx="2" fill="#8A7C55"/>
+<circle cx="177" cy="124" r="4.5" fill="#BBAD88"/><path d="M175 124l1.5 1.5 3-3" stroke="#072B41" stroke-width="1.4" fill="none"/><rect x="185" y="122" width="30" height="4" rx="2" fill="#8A7C55"/>
+<circle cx="177" cy="138" r="4.5" fill="none" stroke="#BBAD88" stroke-width="1.5"/><rect x="185" y="136" width="24" height="4" rx="2" fill="#DDD5C2"/>
+<rect x="174" y="152" width="44" height="14" rx="7" fill="#072B41"/><rect x="184" y="157" width="24" height="4" rx="2" fill="#FFFFFF"/>
+<g transform="translate(196 22)"><circle cx="0" cy="0" r="15" fill="#BBAD88"/><path d="M-7 -2a7 7 0 0 1 12-3.5M7 2a7 7 0 0 1-12 3.5" fill="none" stroke="#072B41" stroke-width="2" stroke-linecap="round"/><path d="M5 -9v4.5h-4.5M-5 9v-4.5h4.5" fill="none" stroke="#072B41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M232 122h30" stroke="#8A7C55" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M260 115l9 7-9 7" fill="none" stroke="#8A7C55" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="272" y="104" width="56" height="36" rx="18" fill="#BBAD88"/>
+<text x="300" y="127" text-anchor="middle" font-family="Outfit, sans-serif" font-size="14" font-weight="700" fill="#072B41">eSocial</text>
+</svg>
+</div>
+<div class="btns"><a class="btn" href="https://www.instagram.com/reel/DPmOJxPDJaP/">▶ Veja em ação</a></div>
+</div>
+</section>
+
+<section class="s" aria-label="Diferenciais">
+<div class="in" style="padding-top:calc(28px + env(safe-area-inset-top))">
+<img src="img/logo-azul.png" alt="Domix Grupo" style="height:52px;width:auto;margin-bottom:14px">
+<div class="k">Diferenciais</div>
+<h2>Quase 20 anos atendendo <b>grandes grupos</b></h2>
+<div class="grid2">
+<div class="card"><b>Segurança</b><span>Drone e robô reduzem a exposição de pessoas ao risco</span></div>
+<div class="card"><b>Tecnologia</b><span>Drone de limpeza, robô terrestre e o sistema DOMIX SST</span></div>
+<div class="card"><b>Custo-benefício</b><span>Mais produtividade por operação, com menos retrabalho</span></div>
+<div class="card"><b>Padronização</b><span>Procedimentos e aplicação uniformes em cada serviço</span></div>
+<div class="card"><b>Controle</b><span>Relatórios técnicos e registro de cada operação</span></div>
+<div class="card"><b>Legislação</b><span>Execução conforme as NRs e as normas sanitárias e ambientais</span></div>
+</div>
+<div class="tech">
+<div><div class="k">Corpo técnico diferenciado</div><b>Prof. Dr. Jorge Luis Almeida Correia</b>
+<small>Pós-Doutor em Biotecnologia · Doutor (UFC) · Engenheiro de Segurança do Trabalho (UNIFOR) · Especialista em Higiene Ocupacional e Perícias (PUC Minas) · Engenheiro Agrônomo (UFC) · Especialista em Proteção de Plantas (UFV) · Perito judicial do TRT-7</small></div>
+<img src="img/equipe.jpg" alt="Equipe Domix com o drone de limpeza">
+</div>
+</div>
+</section>
+
+<section class="s dark" aria-label="Contato">
+<div class="in" style="padding-top:calc(28px + env(safe-area-inset-top))">
+<img src="img/logo-branca.png" alt="Domix Grupo" style="height:52px;width:auto;margin-bottom:18px">
+<div class="k">Fale com a Domix</div>
+<h2>Que empresa tem um <b>pós-doutor</b> para te ajudar?</h2>
+<div class="btns">
+<a class="btn wa" href="https://wa.me/5585992424276?text=Ol%C3%A1!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20da%20Domix%20e%20quero%20saber%20mais."><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3c.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Falar no WhatsApp</a>
+<a class="btn" href="https://www.instagram.com/domixservicos/">@domixservicos</a>
+</div>
+<span class="big">(85) 99242-4276</span>
+<div class="map">
+<div>
+<div class="contact">Comercial e WhatsApp<br>Fixo: (85) 3260-3476<br>comercial@domixservicos.com.br<br>Matriz: Travessa Bahia, 71, Centro – Eusébio/CE<br>Atendimento: 07h–12h e 13h–17h</div>
+</div>
+<div style="text-align:center"><img src="img/mapa-nordeste.svg" alt="Mapa do Brasil com o Nordeste destacado"><div style="font-size:14px;font-weight:600;color:var(--gold)">Atendimento em todo o Nordeste</div><div class="credit">Mapa: MapSVG / V. Cazanave, CC BY 4.0</div></div>
+</div>
+</div>
+</section>
+
+</main>
+<nav class="nav" aria-label="Navegação">
+<button id="prev" aria-label="Página anterior">‹</button>
+<div class="dots" id="dots"></div>
+<button id="next" aria-label="Próxima página">›</button>
+</nav>
+<script>
+{
+const deck=document.getElementById('deck'),slides=[...deck.children],dots=document.getElementById('dots'),prev=document.getElementById('prev'),next=document.getElementById('next');
+let cur=0;
+dots.innerHTML=slides.map((s,i)=>'<button aria-label="Ir para a página '+(i+1)+'"></button>').join('');
+const db=[...dots.children];
+const go=i=>{i=Math.max(0,Math.min(slides.length-1,i));slides[i].scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',inline:'start',block:'nearest'})};
+const mark=i=>{cur=i;db.forEach((b,j)=>b.setAttribute('aria-current',j===i));prev.disabled=i===0;next.disabled=i===slides.length-1;
+ slides.forEach((s,j)=>{const v=s.querySelector('video');if(!v)return;if(j===i){v.preload='auto';const p=v.play();if(p&&p.catch)p.catch(()=>{})}else v.pause()})};
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6)mark(slides.indexOf(e.target))})},{root:deck,threshold:[.6]});
+slides.forEach(s=>io.observe(s));
+prev.addEventListener('click',()=>go(cur-1));next.addEventListener('click',()=>go(cur+1));
+db.forEach((b,i)=>b.addEventListener('click',()=>go(i)));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+deck.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const t=document.getElementById(a.getAttribute('href').slice(1));if(t)go(slides.indexOf(t))}));
+mark(0);
+}
+</script>
+</body>
+</html>
